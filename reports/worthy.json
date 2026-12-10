@@ -1,0 +1,362 @@
+{
+  "site": "https://realtor.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/agen-properti/",
+      "score": 87
+    },
+    {
+      "url": "/apartemen/",
+      "score": 87
+    },
+    {
+      "url": "/berita/",
+      "score": 85
+    },
+    {
+      "url": "/dijual/",
+      "score": 87
+    },
+    {
+      "url": "/disewa/",
+      "score": 87
+    },
+    {
+      "url": "/es_amenity/dishwasher/",
+      "score": 85
+    },
+    {
+      "url": "/es_amenity/dryer/",
+      "score": 85
+    },
+    {
+      "url": "/es_amenity/garbage-disposal/",
+      "score": 85
+    },
+    {
+      "url": "/es_amenity/jacuzzi/",
+      "score": 85
+    },
+    {
+      "url": "/es_amenity/microwave/",
+      "score": 85
+    },
+    {
+      "url": "/es_amenity/oven/",
+      "score": 85
+    },
+    {
+      "url": "/es_amenity/refrigerator/",
+      "score": 85
+    },
+    {
+      "url": "/es_amenity/tv/",
+      "score": 85
+    },
+    {
+      "url": "/es_amenity/wifi/",
+      "score": 85
+    },
+    {
+      "url": "/es_basement/finished/",
+      "score": 85
+    },
+    {
+      "url": "/es_basement/partially-finished/",
+      "score": 85
+    },
+    {
+      "url": "/es_exterior_material/brick/",
+      "score": 85
+    },
+    {
+      "url": "/es_exterior_material/stone/",
+      "score": 85
+    },
+    {
+      "url": "/es_exterior_material/wood/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/air-conditioning/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/balcony/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/bellhop/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/carbon-monoxide-detector/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/elevator/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/fire-alarm/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/fireplace/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/garden/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/heating/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/smoke-detector/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/swimming-pool/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/terrace/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/trash-removal/",
+      "score": 85
+    },
+    {
+      "url": "/es_feature/wifi/",
+      "score": 85
+    },
+    {
+      "url": "/es_floor_covering/carpet/",
+      "score": 85
+    },
+    {
+      "url": "/es_floor_covering/slate/",
+      "score": 85
+    },
+    {
+      "url": "/es_floor_covering/softwood/",
+      "score": 85
+    },
+    {
+      "url": "/es_label/featured/",
+      "score": 85
+    },
+    {
+      "url": "/es_label/foreclosure/",
+      "score": 85
+    },
+    {
+      "url": "/es_neighborhood/miami-beach/",
+      "score": 85
+    },
+    {
+      "url": "/es_neighborhood/stores/",
+      "score": 85
+    },
+    {
+      "url": "/es_parking/garage-attached/",
+      "score": 85
+    },
+    {
+      "url": "/es_parking/garage-detached/",
+      "score": 85
+    },
+    {
+      "url": "/es_roof/slate/",
+      "score": 85
+    },
+    {
+      "url": "/es_status/open/",
+      "score": 85
+    },
+    {
+      "url": "/grid-layout/",
+      "score": 87
+    },
+    {
+      "url": "/gudang/",
+      "score": 87
+    },
+    {
+      "url": "/kantor/",
+      "score": 87
+    },
+    {
+      "url": "/karir/",
+      "score": 90
+    },
+    {
+      "url": "/kios/",
+      "score": 87
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 90
+    },
+    {
+      "url": "/list-layout/",
+      "score": 87
+    },
+    {
+      "url": "/map-view/",
+      "score": 87
+    },
+    {
+      "url": "/panduan/beli/",
+      "score": 85
+    },
+    {
+      "url": "/panduan/cerita-rumah/",
+      "score": 85
+    },
+    {
+      "url": "/panduan/hukum-dan-pajak-properti/",
+      "score": 85
+    },
+    {
+      "url": "/panduan/",
+      "score": 87
+    },
+    {
+      "url": "/panduan/jual/",
+      "score": 85
+    },
+    {
+      "url": "/panduan/lain/",
+      "score": 85
+    },
+    {
+      "url": "/panduan/pembiayaan/",
+      "score": 85
+    },
+    {
+      "url": "/panduan/sewa/",
+      "score": 85
+    },
+    {
+      "url": "/panduan/tips-rumah-dan-apartemen/",
+      "score": 85
+    },
+    {
+      "url": "/panduan/wawasan-properti/",
+      "score": 85
+    },
+    {
+      "url": "/privacy-policy/",
+      "score": 87
+    },
+    {
+      "url": "/profile/",
+      "score": 87
+    },
+    {
+      "url": "/properti-baru/",
+      "score": 87
+    },
+    {
+      "url": "/property-category/for-rent/",
+      "score": 85
+    },
+    {
+      "url": "/property-category/for-sale/",
+      "score": 85
+    },
+    {
+      "url": "/property-type/apartment/",
+      "score": 85
+    },
+    {
+      "url": "/property-type/apartments/",
+      "score": 85
+    },
+    {
+      "url": "/property-type/condos/",
+      "score": 85
+    },
+    {
+      "url": "/property-type/office/",
+      "score": 85
+    },
+    {
+      "url": "/property-type/rumah/",
+      "score": 85
+    },
+    {
+      "url": "/property-type/townhouses/",
+      "score": 85
+    },
+    {
+      "url": "/property/citraland-woodland/",
+      "score": 90
+    },
+    {
+      "url": "/property/gudang-bhaskara-sari/",
+      "score": 90
+    },
+    {
+      "url": "/property/kantor-raya-darmo/",
+      "score": 90
+    },
+    {
+      "url": "/property/one-icon-residence/",
+      "score": 90
+    },
+    {
+      "url": "/property/ruko-raya-rungkut/",
+      "score": 90
+    },
+    {
+      "url": "/property/soho-pakis-square/",
+      "score": 90
+    },
+    {
+      "url": "/ruko/",
+      "score": 87
+    },
+    {
+      "url": "/rumah/",
+      "score": 87
+    },
+    {
+      "url": "/search-results/",
+      "score": 87
+    },
+    {
+      "url": "/simulasi-kpr/",
+      "score": 90
+    },
+    {
+      "url": "/soho/",
+      "score": 87
+    },
+    {
+      "url": "/tanah/",
+      "score": 87
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 90
+    },
+    {
+      "url": "/terms-and-conditions/",
+      "score": 87
+    },
+    {
+      "url": "/titip-properti/",
+      "score": 90
+    },
+    {
+      "url": "/titip-properti/register/",
+      "score": 87
+    }
+  ]
+}
